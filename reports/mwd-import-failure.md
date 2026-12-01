@@ -1,8 +1,8 @@
 # MWD import failure
 
-- Run: https://github.com/NTUT-Vincent/TWFoodMCP/actions/runs/45325437469
-- Trigger commit: 4da09dc8aaee4a579d5d826ed106b246ffae90e5
-- Recorded at: 2026-11-24T05:03:42+00:00
+- Run: https://github.com/NTUT-Vincent/TWFoodMCP/actions/runs/46611917119
+- Trigger commit: bda9dd6ca2c36ab10b5da29af86144ddfff1efe0
+- Recorded at: 2026-12-01T09:57:42+00:00
 - crawl: success
 - validate: failure
 - commit_data: skipped
